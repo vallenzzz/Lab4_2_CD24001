@@ -25,4 +25,4 @@ function checkout() {
     document.getElementById("cart-items").innerHTML = "";
     total = 0;
     document.getElementById("total").textContent = total.toFixed(2);
-}
+}                 
